@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-15T17:38:25.116Z</id>
+    <id>urn:2026-12-16T10:35:11.113Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T17:38:25.116Z</updated>
+    <updated>2026-12-16T10:35:11.113Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained]]></title>
+        <id>6b21921bbf48f6d0600fc926</id>
+        <link href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"/>
+        <updated>2026-12-15T19:16:43.000Z</updated>
+        <summary type="html"><![CDATA[Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending]]></summary>
+        <author>
+            <name>Rohit Lakhotia</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[frame-sizing]]></title>
         <id>https://css-tricks.com/?page_id=399644</id>
@@ -199,16 +209,6 @@ What’s !important Newsletter #23 originally handwritten and published with lov
         <summary type="html"><![CDATA[What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Luke Murphy)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Container Runtime in Go]]></title>
-        <id>6b1738fad14f0ce59994ecc5</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/"/>
-        <updated>2026-12-07T22:53:45.000Z</updated>
-        <summary type="html"><![CDATA[When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di]]></summary>
-        <author>
-            <name>Karan Pratap Singh</name>
         </author>
     </entry>
     <entry>
